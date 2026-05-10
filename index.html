@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space In(N)Yegers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container" id="gameParent">
+        <div id="roundOverlay">ROUND 1</div>
+        <div class="hud">
+            <div>РАХУНОК: <span id="score">0</span></div>
+            <div>РАУНД: <span id="round">1</span></div>
+            <div>ЖИТТЯ: <span id="lives">3</span></div>
+            <div>НАЙКРАЩИЙ РАУНД: <span id="bestRound">0</span></div>
+            <div>РЕКОРД ОЧОК: <span id="bestScore">0</span></div>
+        </div>
+
+        <!-- Екран старту -->
+        <div class="start-screen" id="startScreen">
+            <h1>SPACE IN(N)YEGERS</h1>
+            <p>ЗАХИСТИ МАРС ВІД ЗАГАРБНИКІВ</p>
+            <button id="startButton" onclick="startGame()" disabled>ЗАВАНТАЖЕННЯ...</button>
+        </div>
+
+        <div class="game-over" id="gameOver" style="display: none;">
+            <h1>MISSION FAILED</h1>
+            <p>МАРС ПАВ...</p>
+            <button onclick="restartGame()">СПРОБУВАТИ ЩЕ</button>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
